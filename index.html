@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math Blitz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <!-- Start Screen -->
+    <section id="start-screen" class="screen active">
+      <div class="badge">60-SECOND CHALLENGE</div>
+      <h1>Math Blitz</h1>
+      <p class="subtitle">
+        Think fast, pick right, and beat the clock—three options, one right answer!
+      </p>
+
+      <div class="high-score-box">
+        <span>Best Score</span>
+        <strong id="start-high-score">0</strong>
+      </div>
+
+      <button id="start-btn" class="primary-btn">Start Game</button>
+      <p class="hint">Tip: You can also use keys <strong>A / B / C</strong> or <strong>1 / 2 / 3</strong></p>
+    </section>
+
+    <!-- Game Screen -->
+    <section id="game-screen" class="screen">
+      <header class="hud">
+        <div class="stat">
+          <span class="label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="stat">
+          <span class="label">Streak</span>
+          <strong id="streak">0 🔥</strong>
+        </div>
+        <div class="stat">
+          <span class="label">Time</span>
+          <strong id="timer-text">60s</strong>
+        </div>
+      </header>
+
+      <div class="timer-track">
+        <div id="timer-bar" class="timer-fill"></div>
+      </div>
+
+      <div class="level-row">
+        <span id="level-badge" class="level-badge">Level 1 • Warmup</span>
+      </div>
+
+      <div class="question-card">
+        <div id="question" class="question">12 + 8 = ?</div>
+      </div>
+
+      <div class="options" id="options-container">
+        <button class="option-btn" data-index="0">
+          <span class="key-tag">A</span>
+          <span class="opt-value">20</span>
+        </button>
+        <button class="option-btn" data-index="1">
+          <span class="key-tag">B</span>
+          <span class="opt-value">22</span>
+        </button>
+        <button class="option-btn" data-index="2">
+          <span class="key-tag">C</span>
+          <span class="opt-value">18</span>
+        </button>
+      </div>
+
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+    </section>
+
+    <!-- Game Over Screen -->
+    <section id="gameover-screen" class="screen">
+      <div class="badge">TIME'S UP!</div>
+      <h2>Game Over</h2>
+      <p id="high-score-msg" class="new-record"></p>
+
+      <div class="results-grid">
+        <div class="result-card">
+          <span>Final Score</span>
+          <strong id="final-score">0</strong>
+        </div>
+        <div class="result-card">
+          <span>Best Streak</span>
+          <strong id="best-streak">0</strong>
+        </div>
+        <div class="result-card">
+          <span>Accuracy</span>
+          <strong id="accuracy">0%</strong>
+        </div>
+      </div>
+
+      <button id="restart-btn" class="primary-btn">Play Again</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
